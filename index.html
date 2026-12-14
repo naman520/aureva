@@ -2427,6 +2427,29 @@
 #startDemo .playmark{top:50%;right:50%;transform:translate(50%,-50%);width:58px;height:58px}
 .demoBlock p{font-size:14px;text-align:center;margin:14px auto;max-width:360px;color:#fff5dc}
 @media(max-width:480px){.moviehead h2{font-size:clamp(23px,7.2vw,31px)}.moviehead .eyebrow{letter-spacing:1px;font-size:9px}.rowbuttons{gap:3px}.rowbuttons button{width:32px;height:32px}.playmark{width:37px;height:37px;right:9px;bottom:9px}}
+</style><style>
+.hero .urgency{display:none}
+.order-info{margin-top:16px;display:grid;gap:8px;text-align:left;font:15px/1.32 Lato,Arial,sans-serif;letter-spacing:normal}
+.order-info svg{display:block;width:21px;height:21px;flex:none}
+.order-info .notice{display:flex;align-items:center;gap:10px;background:#fcebea;color:#911e19;border-radius:11px;padding:10px 13px;font-variant-numeric:tabular-nums}
+.order-info .shipping{background:#e7f4e9;color:#105331;padding-block:12px}
+.shipping small{display:block;font-size:14px;margin-top:2px}
+.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:4px}
+.benefits>div{border:1px solid #e1dacb;background:#fffaf0;border-radius:12px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:16px 2px 12px;gap:8px;font-size:14px;font-weight:800;color:#141b17}
+.benefits svg{color:#217344;width:25px;height:25px}
+@media(max-width:980px){.order-info{font-size:14px}.shipping small{font-size:13px}.benefits>div{font-size:12px}.benefits{gap:5px}.order-info .notice{padding:10px;gap:8px}}
+</style><style>
+.hero .order-info{margin:10px 0 0;gap:8px}
+#sampleNote{color:#61533e;font:600 12px/1.3 Arial,sans-serif}
+.order-info .notice{background:#ffe8e6;border:1px solid #f6bcb6;border-left:5px solid #bc2922;color:#91150f;padding:10px 13px;font:700 17px/1.32 Arial,sans-serif}
+.order-info .notice.shipping{background:#e3f6e9;border-color:#b0dcbe;border-left-color:#197145;color:#0b5631}
+.order-info .notice svg{width:23px;height:23px}
+#dispatch{font-size:15px;font-weight:500;line-height:1.55}
+#dispatchTime,#offerTime{font:bold 16px/1.5 monospace;letter-spacing:.02em;display:inline-block;color:white;background:#16603c;padding:0 6px;border-radius:5px}
+#offerTime{background:#ac1e19;margin-left:4px}
+#av-order{margin-top:5px}
+@media(max-width:700px){.order-info .notice{font-size:15px;padding:8px 9px;gap:8px}#dispatch{font-size:13px}#dispatchTime,#offerTime{font-size:14px}.order-info .notice svg{width:20px;height:20px}.hero .order-info{gap:6px}}
+@media(max-width:360px){.order-info .notice{font-size:14px}#dispatchTime,#offerTime{font-size:13px}}
 </style></head>
 <body><div aria-hidden="true" class="scroll-progress"></div>
 <div class="preview" id="preview-label">DESIGN CONCEPT 03 · Product claims, offer and imagery require approval before launch.</div>
@@ -2460,9 +2483,12 @@
 <span class="dot"></span><span data-urgency="">Offer ends in
                 <span class="timer" data-clock="">--:--:--</span></span>
 </div>
-<button class="cta" data-order="" id="av-order">GET 2 BOTTLES FOR ₹699 →</button>
-<div class="subcta">
-<span>✓ Pay on Delivery</span><span>✓ Free Delivery</span>
+
+<div class="order-info"><small id="sampleNote" hidden>Preview · Sample delivery, offer and stock details</small>
+<div class="notice shipping"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 17V6h12v11H8m6-8h4l4 5v3h-2m-6 0h2M2 17h2"/><circle cx="6" cy="17" r="2"/><circle cx="18" cy="17" r="2"/></svg><div><strong id="arrival">Free delivery on both bottles</strong><small id="dispatch"></small></div></div>
+<div class="notice"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="14" r="8"/><path d="M10 2h4m-2 0v4m0 4v4l3 2m3-8 2-2"/></svg><strong id="offerStatus">Buy 1 Get 1 Free · ₹699 for two</strong></div>
+<div class="notice"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 5v10l-9 5-9-5V7Zm-9 5 9 5 9-5m-9 5v10M7 5l9 5"/></svg><span hidden id="lowIcon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 21h20ZM12 10v4m0 3v.3"/></svg></span><strong id="stockStatus">Your pack includes 2 Natural Black bottles</strong></div>
+<button class="cta" data-order="" id="av-order">GET 2 BOTTLES FOR ₹699 →</button><div class="benefits"><div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M5 12h.1M19 12h.1"/></svg>Cash on Delivery</div><div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 17V6h12v11H8m6-8h4l4 5v3h-2m-6 0h2M2 17h2"/><circle cx="6" cy="17" r="2"/><circle cx="18" cy="17" r="2"/></svg>Free Delivery</div><div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 5v6q0 8 9 11 9-3 9-11V5ZM8 12l3 3 5-6"/></svg>No PPD used</div></div>
 </div>
 </div>
 </div>
@@ -2766,12 +2792,22 @@
 </dialog>
 <script>
       // Standalone design configuration. Use actual Shopify product data before publishing.
+      const sample=!window.AUREVA_FULFILMENT && !window.Shopify && typeof window.openTysloForm!=='function';
+      document.getElementById('sampleNote').hidden=!sample;
+      const started=Date.now();
       const CONFIG = {
         preview: false,
         price: 699,
         compareAt: 1398,
         offerEnd: "",
         stock: null,
+        deliveryDate: "", // YYYY-MM-DD from the delivery estimate
+        dispatchCutoff: "", // ISO date and time with time zone
+        ...(sample?{
+          deliveryDate:new Date(started+7*86400000+19800000).toISOString().slice(0,10),
+          dispatchCutoff:new Date(started+2815000).toISOString(),
+          stock:9
+        }:window.AUREVA_FULFILMENT),
         mediaUrl: "",
         mediaTitle: "",
         ugcVideos: {},
@@ -2900,8 +2936,36 @@ ugc.addEventListener("close", () => {
           el.append(p);
         });
       }
+      const byId=id=>document.getElementById(id);
+      const indiaDay=t=>new Date(t+19800000).toISOString().slice(0,10);
+      const fmtTime=n=>[Math.floor(n/3600),Math.floor(n/60)%60,n%60].map(x=>String(x).padStart(2,'0')).join(':');
+      const cutoff=Date.parse(CONFIG.dispatchCutoff);
+      const {stock,deliveryDate}=CONFIG;
+      if(Number.isInteger(stock)&&stock>=0){
+        const low=stock<=10;
+        byId('stockStatus').textContent=stock===0?'Out of stock':low?'Hurry! Only '+stock+' left in stock':'In stock · Pack of 2';
+        byId('lowIcon').hidden=!low;
+        byId('lowIcon').previousElementSibling.style.display=low?'none':'block';
+        if(!stock)document.querySelectorAll('[data-order]').forEach(b=>{b.disabled=true;b.textContent='OUT OF STOCK'});
+      }
       function tick() {
         const remaining = Math.floor((end - Date.now()) / 1000);
+        const now=Date.now(),sec=Math.ceil((cutoff-now)/1000);
+        const today=indiaDay(now);
+        const eta=Date.parse(deliveryDate);
+        const update=(id,value)=>{if(byId(id).textContent!==value)byId(id).textContent=value};
+        const valid=Number.isFinite(eta)&&deliveryDate>=today&&(!Number.isFinite(cutoff)||sec>0);
+        update('arrival',valid?'Order today, get it by '+new Date(eta).toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short',timeZone:'Asia/Kolkata'}):'Free delivery on both bottles');
+        const dispatch=byId('dispatch');
+        if(sec>0&&(sample||indiaDay(cutoff)===today)){
+          if(!byId('dispatchTime'))dispatch.innerHTML='Order in the next <b id="dispatchTime"></b> for dispatch '+(indiaDay(cutoff)===today?'today':'tomorrow');
+          update('dispatchTime',fmtTime(sec));
+        }else dispatch.textContent='';
+        const left=sample?Math.ceil((started+800000-now)/1000):remaining;
+        if(left>0){
+          if(!byId('offerTime'))byId('offerStatus').innerHTML='Offer price ends in <b id="offerTime"></b>';
+          update('offerTime',left<3600?fmtTime(left).slice(3):fmtTime(left));
+        }else update('offerStatus','Buy 1 Get 1 Free · ₹699 for two');
         document.querySelectorAll("[data-urgency]").forEach((e) => {
           if (!Number.isFinite(end) || remaining <= 0) {
             e.parentElement.hidden = !(
